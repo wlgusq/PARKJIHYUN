@@ -1,0 +1,300 @@
+@charset "utf-8";
+
+:root{
+        --middle-font: #fff;
+        --light-font: #757575;
+
+        --space-11: 11px;
+        --space-15: 15px;
+        --space-20: 20px;
+        --space-25: 25px;
+        --space-35: 35px;
+        --space-55: 55px;
+        --space-70: 70px;
+        --space-90: 90px;
+        --space-130: 130px;
+        --space-170: 170px;
+
+        --mini-font: 13px;
+        --base-font: 16px;
+        --semi-font: 23px;
+        --icon-font: 21px;
+        --stit-font: 48px;
+        --tit-font: 68px;
+
+        --border-radius: 9px;
+}
+
+/* 기본 폰트 및 크기 설정 */
+
+  /* 나눔고딕 */
+@import url('https://fonts.googleapis.com/css2?family=Nanum+Gothic:wght@400;700;800&family=Noto+Sans+KR:wght@100..900&display=swap');
+
+/* 노토산스 */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&display=swap');
+
+/* 프리텐다드 */
+@font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Thin.woff') format('woff');
+font-weight: 100;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-ExtraLight.woff') format('woff');
+font-weight: 200;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Light.woff') format('woff');
+font-weight: 300;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Regular.woff') format('woff');
+font-weight: 400;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Medium.woff') format('woff');
+font-weight: 500;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-SemiBold.woff') format('woff');
+font-weight: 600;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Bold.woff') format('woff');
+font-weight: 700;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendard';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-ExtraBold.woff') format('woff');
+font-weight: 800;
+font-style: normal;
+}
+        @font-face {
+font-family: 'Pretendardk';
+src: url('https://fastly.jsdelivr.net/gh/Project-Noonnu/noonfonts_2107@1.1/Pretendard-Black.woff') format('woff');
+font-weight: 900;
+font-style: normal;
+        }
+
+
+
+
+
+
+body{
+background: #000;
+font-size: 18px;
+font-weight: 400;
+line-height: 30px;
+overflow-x: hidden;
+text-decoration: none;
+-webkit-font-smoothing: antialiased;
+
+
+        &::-webkit-scrollbar{
+                width: 6px;
+        }
+
+        &::-webkit-scrollbar-track{
+                background: transparent;
+        }
+
+        &::-webkit-scrollbar-thumb{
+                background: var(--light-font);
+                border-radius: 10px;
+        }
+}
+
+
+
+/* hugeicon 스트록 관련 */
+[class^="hugi-"], [class*=" hugi-"] {
+        font-weight: normal !important;
+        font-style: normal !important;
+        -webkit-text-stroke: 0 !important;
+}
+
+
+
+
+
+
+/* main{overflow-x: hidden;} */
+
+a{color: var(--middle-font); text-decoration: none;}
+
+  *{font-family: 'Pretendard', 'Noto Sans KR', 'Nanum Gothic', sans-serif; letter-spacing: .5px;}
+h2{color: var(--middle-font); font-weight: 700;}
+h1, h3, h4, h5, h6{color: var(--middle-font); font-weight: 700;}
+
+i{font-size: 21px;}
+
+html, body, div, span, applet, object, iframe,
+p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video, input{font-family: 'Pretendard', 'Noto Sans KR', 'Nanum Gothic', sans-serif;
+color: var(--middle-font); font-weight: 400; letter-spacing: .5px;}
+
+p{line-height: 30px; font-size: 18px; font-weight: 400;}
+
+footer *{font-size: 16px; font-weight: 500; line-height: 0;}
+
+footer{
+font-family: 'Pretendard', 'Noto Sans KR', 'Nanum Gothic', sans-serif; color: #fff; font-size: 15px;}
+
+footer *{color: #fff; font-weight: 400; font-size: 15px; line-height: normal;}
+
+footer > .f_box > address{font-weight: 400; font-size: 15px;}
+
+
+
+button{cursor: pointer;}
+button:hover{outline: none !important;}
+button:focus{outline: none !important;}
+input:focus{outline: none}
+input::placeholder{color: var(--placeholder);}
+textarea:hover{outline: none;}
+textarea:focus{outline: none}
+textarea::placeholder{color: var(--placeholder);}
+select:hover{outline: none !important;}
+select:focus{outline: none !important;}
+input[readonly]:hover {outline: none;}
+input[readonly]:focus {outline: none;}
+/* .t_btn:has(input[type="radio"]):hover {outline: none;}
+.t_btn:has(input[type="radio"]):focus {outline: none;} */
+input[type="search"]::-webkit-search-cancel-button {
+        -webkit-appearance: none;
+        appearance: none;
+}
+
+
+
+/* 배경 그라데이션 */
+@property --x1 { syntax: '<percentage>'; inherits: false; initial-value: 10%; }
+@property --y1 { syntax: '<percentage>'; inherits: false; initial-value: 20%; }
+@property --x2 { syntax: '<percentage>'; inherits: false; initial-value: 27%; }
+@property --y2 { syntax: '<percentage>'; inherits: false; initial-value: 70%; }
+@property --x3 { syntax: '<percentage>'; inherits: false; initial-value: 10%; }
+@property --y3 { syntax: '<percentage>'; inherits: false; initial-value: 84%; }
+@property --x4 { syntax: '<percentage>'; inherits: false; initial-value: 37%; }
+@property --y4 { syntax: '<percentage>'; inherits: false; initial-value: 20%; }
+@property --x5 { syntax: '<percentage>'; inherits: false; initial-value: 50%; }
+@property --y5 { syntax: '<percentage>'; inherits: false; initial-value: 80%; }
+@property --x6 { syntax: '<percentage>'; inherits: false; initial-value: 66%; }
+@property --y6 { syntax: '<percentage>'; inherits: false; initial-value: 21%; }
+@property --x7 { syntax: '<percentage>'; inherits: false; initial-value: 77%; }
+@property --y7 { syntax: '<percentage>'; inherits: false; initial-value: 80%; }
+@property --x8 { syntax: '<percentage>'; inherits: false; initial-value: 87%; }
+@property --y8 { syntax: '<percentage>'; inherits: false; initial-value: 32%; }
+
+
+.mesh-gradient {
+        position: relative;
+        overflow: hidden;
+        background: #003694;
+
+        &::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+
+        background:
+        radial-gradient(at var(--x1) var(--y1), #9bdcff 0%, transparent 55%),
+        radial-gradient(at var(--x2) var(--y2), #6991d3 0%, transparent 55%),
+        radial-gradient(at var(--x3) var(--y3), #6991d3 0%, transparent 55%),
+        radial-gradient(at var(--x4) var(--y4), #8d6ad4 0%, transparent 55%),
+        radial-gradient(at var(--x5) var(--y5), #0454ff 0%, transparent 55%),
+        radial-gradient(at var(--x6) var(--y6), #0873bf 0%, transparent 55%),
+        radial-gradient(at var(--x7) var(--y7), #0454ff 0%, transparent 55%),
+        radial-gradient(at var(--x8) var(--y8), #bfe9ff 0%, transparent 55%),
+        linear-gradient(135deg, #003694 0%, #0454ff 50%, #0873bf 100%);
+
+        animation:
+        mesh-flow 5s ease-in-out infinite alternate,
+        mesh-color 3s ease-in-out infinite alternate;
+        }
+}
+
+
+@keyframes mesh-flow {
+        0% {
+        --x1: 5%;   --y1: 15%;
+        --x2: 25%;  --y2: 75%;
+        --x3: 8%;   --y3: 88%;
+        --x4: 35%;  --y4: 15%;
+        --x5: 48%;  --y5: 85%;
+        --x6: 65%;  --y6: 15%;
+        --x7: 80%;  --y7: 85%;
+        --x8: 90%;  --y8: 25%;
+        }
+
+        33% {
+        --x1: 22%;  --y1: 32%;
+        --x2: 38%;  --y2: 62%;
+        --x3: 20%;  --y3: 72%;
+        --x4: 48%;  --y4: 28%;
+        --x5: 58%;  --y5: 68%;
+        --x6: 78%;  --y6: 35%;
+        --x7: 68%;  --y7: 73%;
+        --x8: 82%;  --y8: 45%;
+        }
+
+        66% {
+        --x1: 12%;  --y1: 48%;
+        --x2: 20%;  --y2: 55%;
+        --x3: 32%;  --y3: 82%;
+        --x4: 42%;  --y4: 38%;
+        --x5: 42%;  --y5: 62%;
+        --x6: 62%;  --y6: 25%;
+        --x7: 86%;  --y7: 63%;
+        --x8: 72%;  --y8: 32%;
+        }
+
+        100% {
+        --x1: 28%;  --y1: 20%;
+        --x2: 34%;  --y2: 82%;
+        --x3: 14%;  --y3: 68%;
+        --x4: 55%;  --y4: 18%;
+        --x5: 62%;  --y5: 82%;
+        --x6: 82%;  --y6: 22%;
+        --x7: 70%;  --y7: 88%;
+        --x8: 94%;  --y8: 42%;
+        }
+}
+
+
+@keyframes mesh-color {
+        0% {
+        filter: hue-rotate(0deg) saturate(1);
+        }
+
+        50% {
+        filter: hue-rotate(12deg) saturate(1.15);
+        }
+
+        100% {
+        filter: hue-rotate(-8deg) saturate(.95);
+        }
+}
